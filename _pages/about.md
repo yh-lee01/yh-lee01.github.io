@@ -4,7 +4,6 @@ title: about
 permalink: /
 subtitle: >
   Senior Undergraduate, Computer Science and Engineering, <a href="https://www.skku.edu">Sungkyunkwan University</a>
-status: Seeking graduate research positions for Fall 2027
 
 profile:
   align: right

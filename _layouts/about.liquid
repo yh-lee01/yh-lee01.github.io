@@ -56,7 +56,7 @@ layout: default
     {% if page.selected_papers %}
       <section class="home-section">
         <div class="section-head">
-          <h2>selected publications</h2>
+          <h2>publications</h2>
           {% capture all_papers %}{% bibliography_count %}{% endcapture %}
           {% capture selected_papers %}{% bibliography_count --query @*[selected=true]* %}{% endcapture %}
           {% assign all_papers = all_papers | strip | plus: 0 %}

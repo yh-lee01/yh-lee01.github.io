@@ -5,5 +5,5 @@ title: CV
 nav: true
 nav_order: 5
 cv_pdf: /assets/pdf/YohanLee_CV.pdf
-description: Last updated July 29, 2026.
+description: Last updated December 3, 2026.
 ---
