@@ -6,4 +6,4 @@ related_posts: false
 type: award
 ---
 
-Received the **Grand Prize** at the SNU GSDS Ambient AI Competition.
+Received the **Grand Prize**, SNU GSDS Ambient AI Competition.

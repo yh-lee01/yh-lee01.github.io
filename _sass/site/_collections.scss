@@ -20,6 +20,7 @@
 .news-chip--joined { --chip-color: var(--tag-joined); }
 .news-chip--award { --chip-color: var(--tag-award); }
 .news .news-title, .archive .post-link { font-weight: 500; }
+.news strong { font-weight: 500; }
 // "← All …" link at the end of archives, posts and project pages.
 .back-link { margin: var(--sp-6) 0 0; font-size: var(--fs-sm); }
 .distill d-article.back-row { margin-top: var(--sp-6); padding-top: var(--sp-5); border-top: 1px solid var(--global-divider-color); }
@@ -60,10 +61,11 @@
 .publications .abbr, .publications .col-sm-2 { flex: none !important; width: 120px !important; max-width: 120px !important; padding: 0 !important; }
 .publications .preview, .publications .abbr img { width: 120px !important; height: 84px !important; object-fit: contain; border: 1px solid var(--global-divider-color); border-radius: var(--radius-sm); box-shadow: none !important; }
 .publications .col-sm-8, .publications .col-sm-10 { flex: 1 !important; min-width: 0; max-width: none !important; width: auto !important; padding: 0 !important; display: flex; flex-direction: column; }
-.publications .periodical { order: 1; align-self: flex-start; font-style: normal !important; font-size: var(--fs-xs); line-height: 1.5; color: var(--global-text-color-light); margin-bottom: var(--sp-1); }
+.publications .periodical { order: 3; align-self: flex-start; font-style: normal !important; font-size: var(--fs-xs); line-height: 1.5; color: var(--global-text-color-light); margin-bottom: var(--sp-1); }
+.publications .publication-note { margin-bottom: var(--sp-3); }
 .publications .periodical:empty { display: none; }
-.publications ol.bibliography > li .title { order: 2; font-size: var(--fs-md); font-weight: 500; line-height: 1.4; letter-spacing: -0.01em; margin-bottom: var(--sp-2); }
-.publications .author { order: 3; font-size: var(--fs-sm); color: var(--global-text-color-light); margin-bottom: var(--sp-3); }
+.publications ol.bibliography > li .title { order: 1; font-size: var(--fs-md); font-weight: 500; line-height: 1.4; letter-spacing: -0.01em; margin-bottom: var(--sp-2); }
+.publications .author { order: 2; font-size: var(--fs-sm); color: var(--global-text-color-light); margin-bottom: var(--sp-2); }
 // Own name in text color and weight; coauthor links stay quiet until hovered.
 .publications .author > em { font-style: normal; font-weight: 600; color: var(--global-text-color); border-bottom: 0 !important; }
 .publications .author a { color: inherit; border-bottom: 0 !important; }

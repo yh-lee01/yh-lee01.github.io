@@ -6,4 +6,4 @@ related_posts: false
 type: post
 ---
 
-Published a blog post on [Flow Matching for Generative Modeling](/blog/2026/flow-matching/).
+New post: [Flow Matching for Generative Modeling](/blog/2026/flow-matching/).

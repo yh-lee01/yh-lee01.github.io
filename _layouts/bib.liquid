@@ -178,10 +178,10 @@
     {% assign entrytype_text = entrytype | strip_html | strip %}
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
-      {{ periodical | strip }}
+      {% if entry.venue_display %}{{ entry.venue_display }}{% else %}{{ periodical | strip }}{% endif %}
     </div>
     {% if entry.note and entry.note != blank %}
-      <div class="periodical">{{ entry.note | strip }}</div>
+      <div class="periodical publication-note">{% if entry.note_display %}{{ entry.note_display }}{% else %}{{ entry.note | strip }}{% endif %}</div>
     {% endif %}
 
     <!-- Links/Buttons -->
@@ -205,7 +205,7 @@
       {% endif %}
       {% if entry.html %}
         {% if entry.html contains '://' %}
-          <a href="{{ entry.html }}" class="btn btn-sm z-depth-0" role="button">HTML</a>
+          <a href="{{ entry.html }}" class="btn btn-sm z-depth-0" role="button">{% if entry.html contains 'openreview.net/' %}OpenReview{% else %}HTML{% endif %}</a>
         {% else %}
           <a href="{{ entry.html | prepend: '/assets/html/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">HTML</a>
         {% endif %}

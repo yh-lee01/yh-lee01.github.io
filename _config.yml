@@ -280,6 +280,8 @@ filtered_bibtex_keywords:
     poster,
     preview,
     selected,
+    venue_display,
+    note_display,
     slides,
     supp,
     video,
