@@ -14,7 +14,7 @@ layout: default
           {% if socials.scholar_userid %}<a href="https://scholar.google.com/citations?user={{ socials.scholar_userid }}">Scholar</a>{% endif %}
           {% if socials.github_username %}<a href="https://github.com/{{ socials.github_username }}">GitHub</a>{% endif %}
           {% if socials.linkedin_username %}<a href="https://www.linkedin.com/in/{{ socials.linkedin_username }}">LinkedIn</a>{% endif %}
-          <a href="{{ '/cv/' | relative_url }}">CV</a>
+          <a class="about-cv" href="{{ '/cv/' | relative_url }}">CV</a>
         </p>
       {% endif %}
     </div>

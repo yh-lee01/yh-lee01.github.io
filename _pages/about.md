@@ -3,7 +3,8 @@ layout: about
 title: about
 permalink: /
 subtitle: >
-  Senior Undergraduate, Computer Science and Engineering, <a href="https://www.skku.edu">Sungkyunkwan University</a>
+  <span class="about-role">Senior Undergraduate · Computer Science and Engineering</span>
+  <a href="https://www.skku.edu">Sungkyunkwan University</a>
 
 profile:
   align: right

@@ -180,9 +180,11 @@
     <div class="periodical">
       {% if entry.venue_display %}{{ entry.venue_display }}{% else %}{{ periodical | strip }}{% endif %}
     </div>
-    {% if entry.note and entry.note != blank %}
-      <div class="periodical publication-note">{% if entry.note_display %}{{ entry.note_display }}{% else %}{{ entry.note | strip }}{% endif %}</div>
-    {% endif %}
+    {% unless entry.venue_display %}
+      {% if entry.note and entry.note != blank %}
+        <div class="periodical publication-note">{{ entry.note | strip }}</div>
+      {% endif %}
+    {% endunless %}
 
     <!-- Links/Buttons -->
     <div class="links">
