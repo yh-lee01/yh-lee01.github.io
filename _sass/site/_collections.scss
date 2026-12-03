@@ -58,22 +58,22 @@
 .publications ol.bibliography > li .abbr { margin-bottom: 0; }
 .publications .periodical em { font-style: normal; color: inherit; }
 .publications .row { display: flex !important; gap: var(--sp-4); align-items: flex-start; margin: 0; flex-wrap: nowrap; }
-.publications .abbr, .publications .col-sm-2 { flex: none !important; width: 120px !important; max-width: 120px !important; padding: 0 !important; }
+.publications .abbr, .publications .col-sm-2 { order: 2; flex: none !important; width: 120px !important; max-width: 120px !important; padding: 0 !important; }
 .publications .preview, .publications .abbr img { width: 120px !important; height: 84px !important; object-fit: contain; border: 1px solid var(--global-divider-color); border-radius: var(--radius-sm); box-shadow: none !important; }
 .publications .col-sm-8, .publications .col-sm-10 { flex: 1 !important; min-width: 0; max-width: none !important; width: auto !important; padding: 0 !important; display: flex; flex-direction: column; }
-.publications .periodical { order: 3; align-self: flex-start; font-style: normal !important; font-size: var(--fs-xs); line-height: 1.5; color: var(--global-text-color-light); margin-bottom: var(--sp-1); }
-.publications .publication-note { margin-bottom: var(--sp-3); }
+.publications .periodical { order: 2; align-self: flex-start; font-style: normal !important; font-size: var(--fs-sm); line-height: 1.5; color: var(--global-text-color-light); margin-bottom: var(--sp-2); }
+.publications .publication-note { order: 4; font-size: var(--fs-xs); margin-bottom: var(--sp-3); }
 .publications .periodical:empty { display: none; }
 .publications ol.bibliography > li .title { order: 1; font-size: var(--fs-md); font-weight: 500; line-height: 1.4; letter-spacing: -0.01em; margin-bottom: var(--sp-2); }
-.publications .author { order: 2; font-size: var(--fs-sm); color: var(--global-text-color-light); margin-bottom: var(--sp-2); }
+.publications .author { order: 3; font-size: var(--fs-sm); color: var(--global-text-color-light); margin-bottom: var(--sp-2); }
 // Own name in text color and weight; coauthor links stay quiet until hovered.
 .publications .author > em { font-style: normal; font-weight: 600; color: var(--global-text-color); border-bottom: 0 !important; }
 .publications .author a { color: inherit; border-bottom: 0 !important; }
 .publications .author a:hover { color: var(--global-theme-color); text-decoration: underline; }
 .publications .author .fa-circle-info { font-size: var(--fs-xs); color: var(--global-divider-color); filter: brightness(0.8); cursor: help; }
 .publications .author .fa-circle-info:hover { color: var(--global-text-color-light); filter: none; }
-.publications .links { order: 4; display: flex; flex-wrap: wrap; gap: var(--sp-2); }
-.publications .hidden { order: 5; width: 100%; }
+.publications .links { order: 5; display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.publications .hidden { order: 6; width: 100%; }
 .publications ol.bibliography > li div.hidden:is(.abstract, .bibtex, .award) { text-align: left; border: 0; }
 .publications ol.bibliography > li div.hidden.open:is(.abstract, .bibtex, .award) { margin-top: var(--sp-4); border-top: 1px solid var(--global-divider-color); }
 .publications ol.bibliography > li .hidden p { margin: var(--sp-4) 0 0; font-size: var(--fs-sm); line-height: 1.7; }
